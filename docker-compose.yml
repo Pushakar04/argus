@@ -1,0 +1,9 @@
+# Argus local observability stack
+# Filled in on Week 1 Day 2.
+#   Prometheus -> 9090
+#   Grafana    -> 3000
+#   Loki       -> 3100
+#   Promtail   -> 9080
+#   Sample app -> 8000
+
+services: {}
